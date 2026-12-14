@@ -1,0 +1,15 @@
+{
+  "name": "vinclea-negocios",
+  "displayName": "Vinclea Negócios",
+  "version": "0.2.0",
+  "description": "Consulte dados operacionais autorizados do seu negócio na Vinclea.",
+  "author": {
+    "name": "Vinclea",
+    "email": "vinclea.atendimento@gmail.com",
+    "url": "https://vinclea.com.br/"
+  },
+  "homepage": "https://vinclea.com.br/",
+  "icon": "assets/icon.png",
+  "privacyPolicyUrl": "https://go.vinclea.com.br/privacidade/#conexoes-ia",
+  "license": "Proprietary"
+}
