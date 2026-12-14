@@ -1,0 +1,11 @@
+interface:
+  display_name: "Agente Financeiro"
+  short_description: "Recebimentos, despesas, estornos e previsão de caixa"
+  default_prompt: "$vinclea-business-finance, mostre o caixa do mês e separe o realizado do previsto."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vinclea-negocios"
+      description: "Consulta autorizada dos dados do negócio na Vinclea"
+      transport: "streamable_http"
+      url: "https://app.vinclea.com.br/mcp"

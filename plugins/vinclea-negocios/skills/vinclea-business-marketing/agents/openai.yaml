@@ -1,0 +1,11 @@
+interface:
+  display_name: "Agente de Marketing"
+  short_description: "Campanhas e conteúdos com base na oferta pública"
+  default_prompt: "$vinclea-business-marketing, planeje uma campanha de três posts para um serviço publicado."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vinclea-negocios"
+      description: "Consulta autorizada dos dados do negócio na Vinclea"
+      transport: "streamable_http"
+      url: "https://app.vinclea.com.br/mcp"

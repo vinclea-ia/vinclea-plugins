@@ -1,0 +1,11 @@
+interface:
+  display_name: "Agente Comercial"
+  short_description: "Oportunidades, contatos e renovações"
+  default_prompt: "$vinclea-business-follow-up, priorize as oportunidades de renovação e retomada de contatos."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "vinclea-negocios"
+      description: "Consulta autorizada dos dados do negócio na Vinclea"
+      transport: "streamable_http"
+      url: "https://app.vinclea.com.br/mcp"
