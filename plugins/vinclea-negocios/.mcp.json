@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vinclea-negocios": {
+      "type": "http",
+      "url": "https://app.vinclea.com.br/mcp"
+    }
+  }
+}
