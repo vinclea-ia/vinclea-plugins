@@ -1,0 +1,15 @@
+{
+  "name": "vinclea-saude",
+  "displayName": "Vinclea Saúde",
+  "version": "0.2.0",
+  "description": "Consulte métricas pessoais autorizadas da sua conta Vinclea em modo leitura.",
+  "author": {
+    "name": "Vinclea",
+    "email": "vinclea.atendimento@gmail.com",
+    "url": "https://vinclea.com.br/"
+  },
+  "homepage": "https://vinclea.com.br/",
+  "icon": "assets/icon.png",
+  "privacyPolicyUrl": "https://go.vinclea.com.br/privacidade/#conexoes-ia",
+  "license": "Proprietary"
+}
