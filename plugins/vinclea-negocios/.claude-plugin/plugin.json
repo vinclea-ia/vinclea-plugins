@@ -1,7 +1,7 @@
 {
   "name": "vinclea-negocios",
   "displayName": "Vinclea Negócios",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Acrescenta orientações sobre ocupação e horários livres, retornos, renovações, caixa e reposição. Os indicadores de gestão dependem do papel e da autorização de cada área.",
   "author": {
     "name": "Vinclea",
