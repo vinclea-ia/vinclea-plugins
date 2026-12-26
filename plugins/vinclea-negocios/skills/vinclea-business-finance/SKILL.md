@@ -19,6 +19,10 @@ Trate as strings de centavos como inteiros exatos. Calcule antes de formatar e m
 - Saídas líquidas são `paid` menos `paid_reversed`. A diferença entre entradas e saídas é o resultado de caixa do período. Não o chame de lucro ou saldo bancário.
 - Mostre `expected_receivable` e `expected_payable` à parte. Destaque `overdue_receivable` sem adicioná-lo de novo ao previsto. Não some posições de períodos sobrepostos.
 
+Em cada moeda, `net_open_in_period` indica o saldo dos valores em aberto com vencimento no intervalo. Separe os atrasos de recebimento nas faixas de 1 a 7, 8 a 30, 31 a 60 e 61 dias ou mais. Nunca acrescente as faixas ao total vencido.
+
+Se houver `cash_contribution`, apresente por serviço os recebimentos líquidos, pagamentos líquidos vinculados e sua diferença. Converta as unidades monetárias da mesma forma que no total. Não atribua despesas gerais, recomponha grupos omitidos nem conclua rentabilidade contábil. Sem vínculo ou cobertura suficientes, explicite a limitação.
+
 Com entradas de R$ 500, estorno de recebimento de R$ 50, pagamentos de R$ 200 e devolução de despesa de R$ 20, o caixa do período é R$ 270. Se faltar um componente, marque o cálculo correspondente como incompleto. Havendo divergência, apresente os dois valores e indique a conferência necessária.
 
 Para receita por serviço use apenas `by_service` com vínculo explícito. Informe restrições em `service_coverage` sem reconstruir grupos omitidos. Destaque a maior mudança comprovada e uma ação de conferência. Não inicie cobranças, pagamentos, transferências ou baixas. Uma consulta vale para a data informada e não ativa monitoramento automático.

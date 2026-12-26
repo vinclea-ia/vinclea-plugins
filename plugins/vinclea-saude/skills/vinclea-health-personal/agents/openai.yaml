@@ -1,11 +1,11 @@
 interface:
   display_name: "Agente de Saúde Pessoal"
-  short_description: "Hábitos, evolução e cobertura dos registros pessoais"
-  default_prompt: "$vinclea-health-personal, resuma minha semana de atividade e sono e indique os dias sem dados."
+  short_description: "Treinos, alimentação, metas e medidas por origem"
+  default_prompt: "$vinclea-health-personal, compare meu treino planejado e realizado na última semana e indique onde faltam dados."
 dependencies:
   tools:
     - type: "mcp"
       value: "vinclea-saude"
-      description: "Consulta autorizada dos dados pessoais da Vinclea e do Apple Saúde"
+      description: "Leitura pessoal da Vinclea e das fontes Apple Saúde e Conexão Saúde quando autorizadas"
       transport: "streamable_http"
       url: "https://app.vinclea.com.br/mcp/health"
