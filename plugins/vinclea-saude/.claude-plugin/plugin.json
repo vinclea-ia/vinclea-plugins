@@ -1,7 +1,7 @@
 {
   "name": "vinclea-saude",
   "displayName": "Vinclea Saúde",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Compara séries planejadas e realizadas, porções, metas e medidas da própria conta. Distingue os registros da Vinclea dos dados importados do Apple Saúde e da Conexão Saúde do Android quando essas fontes estão disponíveis.",
   "author": {
     "name": "Vinclea",
